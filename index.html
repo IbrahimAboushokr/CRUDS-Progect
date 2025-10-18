@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>firstProject</title>
+    
+    <!-- ✅ Bootstrap CDN -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+    <!-- hello world -->
+    <div class="crud container">
+        <div class="crud1 text-center text-uppercase my-3">
+            <h2 class="hed1">online shop</h2>
+            <p class="para1">Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+        <div class="input row g-3">
+            <div class="col-12">
+                <input type="text" id="title" placeholder="title" class="form-control">
+            </div>
+
+            <div class="price d-flex flex-wrap gap-2">
+                <input onkeyup="getTotal()" type="number" id="price" placeholder="price" class="form-control col">
+                <input onkeyup="getTotal()" type="number" id="taxis" placeholder="taxis" class="form-control col">
+                <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads" class="form-control col">
+                <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount" class="form-control col">
+                <sumall id="total" class="px-2 py-1 rounded"></sumall>
+                <input type="number" id="count" placeholder="count" class="form-control">
+            </div>
+            <div  class="col-md-12">
+                <input type="text" id="category" placeholder="category" class="form-control">
+            </div>
+
+            <div class="col-12">
+                <button id="submit" class="btn w-100 btn-danger">Create</button>
+            </div>
+        </div>
+
+        <div class="output mt-4">
+            <div class="searchBlock">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search" class="form-control mb-3">
+
+                <div class="btnSearch d-flex justify-content-between mb-3">
+                    <button onclick="getSearchMood(this.id)" id="searchTitle" class="btn  btn-danger w-50 me-2">Search By Title</button>
+                    <button onclick="getSearchMood(this.id)" id="searchCategory" class="btn btn-danger w-50">Search By Category</button>
+                </div>
+
+                <div class="table-responsive">
+                    <div id="deleteAll">
+                    </div>
+                    <table class="table table-dark table-bordered table-hover align-middle text-center">
+                        <thead class="table-light">
+                            <tr>
+                                <th>id</th>
+                                <th>title</th>
+                                <th>price</th>
+                                <th>taxes</th>
+                                <th>ads</th>
+                                <th>discount</th>
+                                <th>category</th>
+                                <th>Total</th>
+                                <th>update</th>
+                                <th>delete</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody">
+                            <!-- <tr>
+                                <td>1</td>
+                                <td>samsug</td>
+                                <td>2000</td>
+                                <td>100</td>
+                                <td>100</td>
+                                <td>100</td>
+                                <td>2100</td>
+                                <td>phone</td>
+                                <td><button id="update" class="btn btn-warning btn-sm">Update</button></td>
+                                <td><button id="delete" class="btn btn-danger btn-sm">Delete</button></td>
+                            </tr> -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
